@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maui and the Sun ☀️</title>
+    <style>
+        :root {
+            --card-bg: #FFFFFF;
+            --text-color: #333333;
+            --primary-btn: #FF8C00;
+            --primary-btn-hover: #FF7F50;
+        }
+
+        /* COOL ANIMATED BACKGROUND */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(-45deg, #FFB6C1, #FFD700, #87CEEB, #9370DB);
+            background-size: 400% 400%;
+            animation: moveBackground 12s ease infinite;
+        }
+
+        @keyframes moveBackground {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .app-container {
+            background-color: var(--card-bg);
+            width: 90%;
+            max-width: 500px;
+            height: 85vh;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            overflow: hidden; /* Hide overflowing screens */
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .screen {
+            display: none;
+            padding: 20px;
+            overflow-y: auto;
+            height: 100%;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .active-screen {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            color: #FF8C00;
+            font-size: 2em;
+            margin-bottom: 5px;
+        }
+
+        .emoji-art {
+            font-size: 4em;
+            margin: 10px 0;
+        }
+
+        .story-text {
+            font-size: 1.2em;
+            line-height: 1.6;
+            text-align: left;
+            padding: 0 5px;
+        }
+
+        .story-text p {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 15px;
+            border-left: 5px solid #FF8C00;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        button {
+            background-color: var(--primary-btn);
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            font-size: 1.2em;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: inherit;
+            margin: 10px;
+            font-weight: bold;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background-color: var(--primary-btn-hover);
+        }
+
+        /* Review Page Styles */
+        .stars {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            font-size: 3em;
+            cursor: pointer;
+            margin: 20px 0;
+        }
+
+        .star {
+            color: #e0e0e0;
+            transition: color 0.2s;
+        }
+
+        .star.selected {
+            color: #FFD700;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+
+        textarea {
+            width: 100%;
+            height: 100px;
+            border-radius: 15px;
+            border: 2px solid #ddd;
+            padding: 15px;
+            font-family: inherit;
+            font-size: 1.1em;
+            box-sizing: border-box;
+            resize: none;
+            margin-bottom: 20px;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: #FF8C00;
+        }
+
+        /* Scrollbar styling */
+        .screen::-webkit-scrollbar { width: 8px; }
+        .screen::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 10px; }
+        .screen::-webkit-scrollbar-thumb { background: #FF8C00; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <div id="story-screen" class="screen active-screen">
+            <h1>Maui & The Sun</h1>
+            <div class="emoji-art">👦🏽 🪢 ☀️</div>
+            
+            <div class="story-text">
+                <p>Long, long ago, the Sun zoomed across the sky way too fast! 🏃‍♂️💨 Because of this, the days were super short. There was no time to play, finish chores, or even eat dinner before it got dark.</p>
+                <p>Maui, a clever hero with a brave heart, said, "This is not fair! I will teach the Sun to slow down." His brothers laughed, but Maui knew he could do it. 🤔✨</p>
+                <p>Maui and his brothers gathered lots of strong flax. They wove the flax together to make giant, super-strong ropes. 🌿🧶</p>
+                <p>They traveled during the long night to the edge of the world, right where the Sun slept. They hid behind rocks and carefully set up a giant trap with their ropes. 🪨🤫</p>
+                <p>When morning came, the Sun stretched and began to rise. WHOOSH! Maui and his brothers pulled the ropes tight! They caught the Sun like a giant glowing fish! 🎣☀️</p>
+                <p>"Let me go!" cried the Sun.<br>"Only if you promise to travel slowly," Maui replied gently but firmly. "Our people need time to live and play in the daylight!" 🗣️✋</p>
+                <p>The Sun was very tired from trying to escape, so he finally agreed. "Okay, Maui. I will take my time crossing the sky." 🐢🌅</p>
+                <p>Maui let the Sun go. From that day on, the Sun moved slowly and warmly across the sky, giving everyone beautiful, long, sunny days. And that is why we have plenty of time to play today! 🎉🌞</p>
+            </div>
+
+            <button onclick="document.getElementById('story-screen').scrollTo({top: 0, behavior: 'smooth'});">Read Again! 📖</button>
+            <button onclick="switchScreen('review-screen')" style="background-color: #9370DB;">Rate the App! ⭐</button>
+        </div>
+
+        <div id="review-screen" class="screen">
+            <h1>App Review</h1>
+            <div class="emoji-art">📝✨</div>
+            <p style="font-size: 1.2em;">How much did you like the story?</p>
+            
+            <div class="stars" id="star-container">
+                <span class="star" onclick="rate(1)">★</span>
+                <span class="star" onclick="rate(2)">★</span>
+                <span class="star" onclick="rate(3)">★</span>
+                <span class="star" onclick="rate(4)">★</span>
+                <span class="star" onclick="rate(5)">★</span>
+            </div>
+
+            <textarea id="review-text" placeholder="Write your review here... (Did you like the cool ropes? Was the Sun funny?) 🖍️"></textarea>
+
+            <button onclick="submitReview()">Submit Review 🚀</button>
+            <br>
+            <button onclick="switchScreen('story-screen')" style="background-color: #aaa; padding: 10px 20px; font-size: 1em;">Back to Story</button>
+        </div>
+
+    </div>
+
+    <script>
+        let currentRating = 0;
+
+        // Function to switch between Story and Review pages
+        function switchScreen(screenId) {
+            document.querySelectorAll('.screen').forEach(screen => {
+                screen.classList.remove('active-screen');
+            });
+            document.getElementById(screenId).classList.add('active-screen');
+            document.getElementById(screenId).scrollTo(0, 0);
+        }
+
+        // Function to handle the Star clicking
+        function rate(stars) {
+            currentRating = stars;
+            const starElements = document.querySelectorAll('.star');
+            
+            // Loop through stars and color them in based on the rating
+            starElements.forEach((star, index) => {
+                if (index < stars) {
+                    star.classList.add('selected');
+                } else {
+                    star.classList.remove('selected');
+                }
+            });
+        }
+
+        // Function to handle submitting the review
+        function submitReview() {
+            const reviewText = document.getElementById('review-text').value;
+            
+            if (currentRating === 0) {
+                alert("Please select a star rating first! ⭐");
+                return;
+            }
+
+            // In a real app, this would send data to a server. Here, we just show a thank you!
+            alert(`Thank you for your ${currentRating}-star review!\n\nYour message: "${reviewText}"`);
+            
+            // Reset the form and go back to the story
+            currentRating = 0;
+            rate(0);
+            document.getElementById('review-text').value = "";
+            switchScreen('story-screen');
+        }
+    </script>
+</body>
+</html>
